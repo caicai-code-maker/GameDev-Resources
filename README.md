@@ -473,6 +473,7 @@ Tools
 * :o2: [Kavex's Spritesheet Maker](https://github.com/Kavex/Spritesheet-Maker) - Free spritesheet maker to replace GlueIT. Has much newer export formats. 
 * :heavy_dollar_sign: [Sprite Sheet Maker](https://isometric8.itch.io/sprite-sheet-maker) - Sprite Sheet Maker is a handy no fuss utility to pack sprites
 * :heavy_dollar_sign: [Sprite Sheet Slicer](https://isometric8.itch.io/sprite-sheet-slicer) - Sprite Sheet Slicer is a handy no fuss utility to slice sprites
+* :free: [SpriteSheet.dev](https://spritesheet.dev/) - Browser tool that packs frames or a GIF into a sprite sheet with TexturePacker JSON, Aseprite JSON or Sparrow XML, and cuts sheets back into frames
 * :triangular_flag_on_post: [SpriteUV2](https://www.spriteuv.com/) - tool for creating optimal meshes for textures/sprites and packing them into an atlas. 
 * :o2: [Stitches](https://draeton.github.io/stitches/) An HTML5 sprite sheet generator 
 * :heavy_dollar_sign: [TexturePacker](https://www.codeandweb.com/texturepacker) - Great spritesheet creation editor. 
